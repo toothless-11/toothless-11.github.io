@@ -18,7 +18,7 @@ params:
   title: toothless
   author: toothless
   # author: ["Me", "You"] # multiple authors
-  images: ["<link or path of image for opengraph, twitter-cards>"]
+  images: ["/images/yy.png"]
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
@@ -42,11 +42,11 @@ params:
   assets:
     # disableHLJS: true # to disable highlight.js
     # disableFingerprinting: true
-    favicon: "<link / abs url>"
-    favicon16x16: "<link / abs url>"
-    favicon32x32: "<link / abs url>"
-    apple_touch_icon: "<link / abs url>"
-    safari_pinned_tab: "<link / abs url>"
+    favicon: "/images/yy.png"
+    favicon16x16: "/images/yy.png"
+    favicon32x32: "/images/yy.png"
+    apple_touch_icon: "/images/yy.png"
+    safari_pinned_tab: "/images/yy.png"
 
   label:
     text: "toothless"
